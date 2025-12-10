@@ -1,0 +1,17 @@
+{
+  "name": "data-insertion-scripts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "florida-data2-part1.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "papaparse": "^5.5.3",
+    "pg": "^8.16.3"
+  }
+}
